@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Alexander Schilinski, open source packages for Laravel and MoonShine, with a sailing catamaran at sunset" width="100%">
+  <img src="images/banner.svg" alt="Alexander Schilinski, web development and open source, with a sailing catamaran at sunset" width="100%">
 </p>
 
 <p align="center">
@@ -10,9 +10,13 @@
 
 ## Hi, I'm Alexander 👋
 
-I'm a developer from Germany and I build free, MIT-licensed packages for [MoonShine](https://moonshine-laravel.com), the Laravel admin panel. They cover everything from a complete online shop to invoices, SEO and legal texts, most of them documented in English, German and Russian.
+I'm a web developer from Germany. I build websites, online shops and tools for web radio stations, and I share a good part of my work as open source.
 
-## 📦 My packages
+## 📦 Open source
+
+### MoonShine and Laravel
+
+30 MIT-licensed packages for [MoonShine](https://moonshine-laravel.com), the Laravel admin panel, most of them documented in English, German and Russian.
 
 | Area | Packages |
 |---|---|
@@ -24,15 +28,23 @@ I'm a developer from Germany and I build free, MIT-licensed packages for [MoonSh
 
 Install any of them with Composer, for example: `composer require schilinskialexander/moonshine-shop`
 
+### Web radio and PHP-Fusion
+
+Add-ons for PHP-Fusion 7 that run on PHP 5 to 8.4, licensed under the AGPLv3:
+
+- [cxm_radiostatus_panel](https://github.com/SchilinskiAlexander/cxm_radiostatus_panel): radio status with current title, cover, presenter, HTML5 player and song requests
+- [gr_sendeplan](https://github.com/SchilinskiAlexander/gr_sendeplan): broadcast schedule, based on Gr_Sendeplan by Ralf Thieme
+- [gr_teamlist](https://github.com/SchilinskiAlexander/gr_teamlist): team list, based on Gr_Teamlist by Ralf Thieme
+
 ## ⛵ My dream: a sailing catamaran
 
-I'm saving up for my own sailing catamaran. The packages are free and stay free. If one of them saves you time or money, you can say thank you with a sponsorship. To be open about it: **sponsorships go towards the boat.**
+I'm saving up for my own sailing catamaran. My open source projects are free and stay free. If one of them saves you time or money, you can say thank you with a sponsorship. To be open about it: **sponsorships go towards the boat.**
 
 <p align="center">
   <a href="https://github.com/sponsors/SchilinskiAlexander"><b>⚓ Come aboard as a sponsor</b></a>
 </p>
 
-You can also help for free: star a package you use, report a bug or tell a colleague about it.
+You can also help for free: star a project you use, report a bug or tell a colleague about it.
 
 ## 💛 Sponsors
 
