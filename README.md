@@ -22,9 +22,7 @@ I'm a developer from Germany and I build free, MIT-licensed packages for [MoonSh
 | 🌐 Website | [pages](https://github.com/SchilinskiAlexander/moonshine-pages), [seo](https://github.com/SchilinskiAlexander/moonshine-seo), [contact](https://github.com/SchilinskiAlexander/moonshine-contact), [newsletter](https://github.com/SchilinskiAlexander/moonshine-newsletter), [portfolio](https://github.com/SchilinskiAlexander/moonshine-portfolio), [services](https://github.com/SchilinskiAlexander/moonshine-services), [cookie-consent](https://github.com/SchilinskiAlexander/moonshine-cookie-consent), [legal-de](https://github.com/SchilinskiAlexander/moonshine-legal-de) |
 | 🔧 Basics | [translatable](https://github.com/SchilinskiAlexander/moonshine-translatable), [two-factor](https://github.com/SchilinskiAlexander/moonshine-two-factor), [register](https://github.com/SchilinskiAlexander/moonshine-register), [german-language](https://github.com/SchilinskiAlexander/MoonShine-German-Language) |
 
-```bash
-composer require schilinskialexander/moonshine-shop
-```
+Install any of them with Composer, for example: `composer require schilinskialexander/moonshine-shop`
 
 ## ⛵ My dream: a sailing catamaran
 
