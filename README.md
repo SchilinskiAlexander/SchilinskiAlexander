@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://schilinskialexander.com/en"><img src="https://img.shields.io/badge/Website-schilinskialexander.com-087380?style=for-the-badge&labelColor=06304a" alt="Website"></a>
-  <a href="https://packagist.org/users/SchilinskiAlexander/packages/"><img src="https://img.shields.io/badge/Packagist-30%20packages-087380?style=for-the-badge&labelColor=06304a&logo=packagist&logoColor=white" alt="30 packages on Packagist"></a>
+  <a href="https://packagist.org/users/SchilinskiAlexander/packages/"><img src="https://img.shields.io/badge/Packagist-free%20packages-087380?style=for-the-badge&labelColor=06304a&logo=packagist&logoColor=white" alt="My packages on Packagist"></a>
   <a href="https://github.com/sponsors/SchilinskiAlexander"><img src="https://img.shields.io/badge/Sponsor-my%20work-ff7a4a?style=for-the-badge&labelColor=06304a&logo=githubsponsors&logoColor=white" alt="Sponsor my work"></a>
 </p>
 
@@ -23,7 +23,7 @@ Do you need a website, a shop or a custom MoonShine admin panel? [See what I can
 
 ### MoonShine and Laravel
 
-30 MIT-licensed packages for [MoonShine](https://moonshine-laravel.com), the Laravel admin panel, most of them documented in English, German and Russian.
+MIT-licensed packages for [MoonShine](https://moonshine-laravel.com), the Laravel admin panel, most of them documented in English, German and Russian.
 
 | Area | Packages |
 |---|---|
